@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Neal Doran</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  .container {
+    display: flex;
+    flex-direction: row-reverse; /* Puts the image on the right */
+    gap: 50px;
+    align-items: flex-start;
+  }
+  .profile-image-container {
+    flex: 0 0 300px; 
+    text-align: center;
+  }
+  .profile-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; /* Crops the image into a perfect circle */
+    object-fit: cover; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  .content {
+    flex: 1;
+  }
+  h1 { font-size: 2.5em; margin-bottom: 0.1em; }
+  h2 { font-size: 1.5em; margin-top: 1.5em; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; }
+  h3 { font-size: 1.2em; margin-top: 1.2em; margin-bottom: 0.2em; }
+  a { color: #0366d6; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul { padding-left: 20px; margin-top: 0.5em; }
+  
+  /* Makes it look good on mobile phones */
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+    .profile-image-container {
+      flex: 0 0 auto;
+      margin-bottom: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile-image-container">
+      <img src="IMG_1220.JPG" alt="Dr. Neal Doran excavating" class="profile-image">
+    </div>
+    
+    <div class="content">
+      <h1>Dr. Neal Doran</h1>
+      <p><strong>Geoscientist & Scientific Data Engineer</strong></p>
+      
+      <p>I build deployed AI/ML systems and production-ready data pipelines optimized for massive scientific databases. I bridge the gap between highly complex natural science datasets and robust computational engineering.</p>
+      
+      <h2>Publications & Projects</h2>
+      
+      <p>My upcoming book on dinosaur morphospatial patterns and contingent emergence is currently in the typesetting phase with Cambridge Scholars Publishing (expected 2026).</p>
+      
+      <h3><a href="https://nealdoran-biodiversity-gap-audit.streamlit.app" target="_blank">Spatial Biodiversity Gap Audit Platform</a></h3>
+      <p>An automated ETL pipeline and live analytical dashboard cross-auditing global IUCN Red List conservation data against a 26-million-record GBIF spatial occurrence dataset.</p>
+      <ul>
+        <li><strong>Stack:</strong> Python, SQLite, Streamlit, Plotly, Pandas</li>
+      </ul>
+
+      <h3><a href="https://socratic-tutor-ascznqxqjn6mrpzqc6gopp.streamlit.app/" target="_blank">Semantic Socratic Tutor</a></h3>
+      <p>A retrieval-augmented generation (RAG) system grounded in a specialized historical and philosophical scientific corpus. The system enforces strict Socratic pedagogical constraints, utilizing vector search to anchor LLM responses entirely to verified source texts.</p>
+      <ul>
+        <li><strong>Stack:</strong> Python, Anthropic Claude API, ChromaDB, Sentence-Transformers, NumPy, Streamlit</li>
+      </ul>
+
+      <h2>Technical Capabilities</h2>
+      <ul>
+        <li><strong>Data Engineering & Infrastructure:</strong> High-throughput ETL pipelines, database normalization, large-scale dataset ingestion (SQL, SQLite). <em>Currently migrating core datasets to spatial SQL environments utilizing PostGIS and GeoPandas.</em></li>
+        <li><strong>AI & Natural Language Processing:</strong> RAG architecture, vector embeddings, semantic search optimization, LLM API integration.</li>
+        <li><strong>Domain Expertise:</strong> Two decades of hands-on experience with deep-time geological, paleontological, and spatial biodiversity data.</li>
+      </ul>
+      
+      <h2>Contact & Writing</h2>
+      <p>Alongside my computational work, I maintain a platform exploring the intersection of the historical sciences, philosophy, and faith. You can find my broader writing at <a href="https://faithandreason25.com" target="_blank">Faith and Reason-25</a>.</p>
+      <p>Find me on <a href="https://github.com/nealdoran" target="_blank">GitHub</a> or <a href="https://www.linkedin.com/in/nealdoran707" target="_blank">LinkedIn</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
